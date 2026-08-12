@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' role='img' aria-labelledby='title desc'>
+  <title id='title'>Portrait placeholder</title>
+  <desc id='desc'>A neutral silhouette indicating where to add a portrait.</desc>
+  <rect width='600' height='600' fill='#f2f2f2'/>
+  <circle cx='300' cy='215' r='105' fill='#c7c7c7'/>
+  <path d='M105 565c13-139 86-220 195-220s182 81 195 220' fill='#c7c7c7'/>
+  <text x='300' y='535' text-anchor='middle' font-family='Arial, sans-serif' font-size='28' fill='#555'>Add portrait</text>
+</svg>
