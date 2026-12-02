@@ -20,6 +20,18 @@ document.addEventListener('DOMContentLoaded', () => {
       publication.hidden = !categories.includes(selectedCategory);
     });
 
+    if (selectedCategory === 'recent') {
+      publications
+        .filter((publication) => publication.dataset.publicationCategories.split(/\s+/).includes(selectedCategory))
+        .sort((a, b) => b.dataset.publicationDate.localeCompare(a.dataset.publicationDate))
+        .forEach((publication) => publicationList.append(publication));
+    } else if (selectedCategory === 'digital-avatar') {
+      publications
+        .filter((publication) => publication.dataset.publicationCategories.split(/\s+/).includes(selectedCategory))
+        .sort((a, b) => Number(a.dataset.publicationOrderDigitalAvatar) - Number(b.dataset.publicationOrderDigitalAvatar))
+        .forEach((publication) => publicationList.append(publication));
+    }
+
     publicationList.setAttribute('aria-labelledby', selectedTab.id);
   };
 
